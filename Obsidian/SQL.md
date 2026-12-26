@@ -1,4 +1,5 @@
 Structured Query Language
 
-+ [[Declarative language]] for interacting with [[relational databases]]
-+ 
++ Used to interact with relational databases
++ store, retrieve, update and delete data from database
+
