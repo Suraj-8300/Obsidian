@@ -1,2 +1,7 @@
-## [[Python]] 
-## [[SQL]] 
+[[Home]]
+
+# Topics
+
+- [[Python]] 
+- [[SQL]] 
+- 
