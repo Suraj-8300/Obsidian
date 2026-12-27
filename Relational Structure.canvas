@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"8de6b8777f76ab77","x":-91,"y":-93,"width":250,"height":60,"type":"text","text":"Relational Structure"},
+		{"id":"e77e6a044b40f5a3","x":-394,"y":110,"width":250,"height":60,"type":"text","text":"[[Table Anatomy]]"}
+	],
+	"edges":[
+		{"id":"905001d22ff3c565","fromNode":"8de6b8777f76ab77","fromSide":"bottom","toNode":"e77e6a044b40f5a3","toSide":"top"}
+	]
+}
