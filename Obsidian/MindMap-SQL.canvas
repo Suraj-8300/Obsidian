@@ -1,15 +1,19 @@
 {
 	"nodes":[
-		{"id":"2708f2b814d126d3","x":-137,"y":-70,"width":250,"height":60,"type":"text","text":"Learn the Basics"},
-		{"id":"48bfbe76333988ed","x":233,"y":-87,"width":287,"height":50,"type":"text","text":""},
-		{"id":"ea5e6088b034b4a1","x":233,"y":-167,"width":287,"height":50,"type":"text","text":"What is Relational Databases?"},
-		{"id":"a2e2f5685bb624bf","x":233,"y":-7,"width":287,"height":50,"type":"text","text":""},
-		{"id":"3ba5503c2c33673c","x":-62,"y":-260,"width":100,"height":60,"type":"text","text":"[[SQL]] "}
+		{"id":"2708f2b814d126d3","type":"text","text":"Learn the Basics","x":-98,"y":-125,"width":175,"height":63},
+		{"id":"48bfbe76333988ed","type":"text","text":"[[RDBMS Benifits and Limitations]] ","x":233,"y":-118,"width":287,"height":50},
+		{"id":"a2e2f5685bb624bf","type":"text","text":"[[SQL vs NoSQL Databases]] ","x":233,"y":-62,"width":287,"height":50},
+		{"id":"ea5e6088b034b4a1","type":"text","text":"What is [[Relational Databases]] ?","x":233,"y":-175,"width":287,"height":50},
+		{"id":"3ba5503c2c33673c","type":"text","text":"[[SQL]] ","x":-58,"y":-260,"width":95,"height":50},
+		{"id":"815b69e99f85280f","type":"text","text":"[[Basic SQL Syntax]]","x":-134,"y":82,"width":250,"height":60},
+		{"id":"6cb2d50bcd544cb8","x":220,"y":82,"width":300,"height":60,"type":"text","text":"[[Data Defination Language ((DDL)]] "}
 	],
 	"edges":[
 		{"id":"fd64864bbe67990c","fromNode":"3ba5503c2c33673c","fromSide":"bottom","toNode":"2708f2b814d126d3","toSide":"top"},
 		{"id":"2e968c9e6a1daba1","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"48bfbe76333988ed","toSide":"left"},
 		{"id":"62dd233779ccbf67","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"ea5e6088b034b4a1","toSide":"left"},
-		{"id":"a1cd2eb92c6b6a61","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"a2e2f5685bb624bf","toSide":"left"}
+		{"id":"a1cd2eb92c6b6a61","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"a2e2f5685bb624bf","toSide":"left"},
+		{"id":"f951aa655a0c3786","fromNode":"2708f2b814d126d3","fromSide":"bottom","toNode":"815b69e99f85280f","toSide":"top"},
+		{"id":"6c3647d2d4105e40","fromNode":"815b69e99f85280f","fromSide":"right","toNode":"6cb2d50bcd544cb8","toSide":"left"}
 	]
 }
