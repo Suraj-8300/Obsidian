@@ -1,19 +1,13 @@
 {
 	"nodes":[
-		{"id":"2708f2b814d126d3","type":"text","text":"Learn the Basics","x":-98,"y":-125,"width":175,"height":63},
-		{"id":"48bfbe76333988ed","type":"text","text":"[[RDBMS Benifits and Limitations]] ","x":233,"y":-118,"width":287,"height":50},
-		{"id":"a2e2f5685bb624bf","type":"text","text":"[[SQL vs NoSQL Databases]] ","x":233,"y":-62,"width":287,"height":50},
-		{"id":"ea5e6088b034b4a1","type":"text","text":"What is [[Relational Databases]] ?","x":233,"y":-175,"width":287,"height":50},
 		{"id":"3ba5503c2c33673c","type":"text","text":"[[SQL]] ","x":-58,"y":-260,"width":95,"height":50},
-		{"id":"815b69e99f85280f","type":"text","text":"[[Basic SQL Syntax]]","x":-134,"y":40,"width":250,"height":60},
-		{"id":"6cb2d50bcd544cb8","x":220,"y":40,"width":300,"height":60,"type":"text","text":"[[Data Defination Language ((DDL)]] "}
+		{"id":"dcb1e6f465161f47","x":145,"y":-486,"width":250,"height":60,"type":"text","text":"[[Foundations & Execution]] "},
+		{"id":"b7d88c993d76ba70","x":141,"y":-416,"width":250,"height":60,"type":"text","text":"DQL (Querying & Shaping)"},
+		{"id":"5955384c30e66046","x":145,"y":-345,"width":250,"height":60,"type":"text","text":"[[DDL (Schema & Constraints)]]"}
 	],
 	"edges":[
-		{"id":"fd64864bbe67990c","fromNode":"3ba5503c2c33673c","fromSide":"bottom","toNode":"2708f2b814d126d3","toSide":"top"},
-		{"id":"2e968c9e6a1daba1","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"48bfbe76333988ed","toSide":"left"},
-		{"id":"62dd233779ccbf67","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"ea5e6088b034b4a1","toSide":"left"},
-		{"id":"a1cd2eb92c6b6a61","fromNode":"2708f2b814d126d3","fromSide":"right","toNode":"a2e2f5685bb624bf","toSide":"left"},
-		{"id":"f951aa655a0c3786","fromNode":"2708f2b814d126d3","fromSide":"bottom","toNode":"815b69e99f85280f","toSide":"top"},
-		{"id":"6c3647d2d4105e40","fromNode":"815b69e99f85280f","fromSide":"right","toNode":"6cb2d50bcd544cb8","toSide":"left"}
+		{"id":"8b6c86143a793d84","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"dcb1e6f465161f47","toSide":"left"},
+		{"id":"32f55a3a931c4646","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"b7d88c993d76ba70","toSide":"left"},
+		{"id":"4f420772d9259df7","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"5955384c30e66046","toSide":"left"}
 	]
 }
