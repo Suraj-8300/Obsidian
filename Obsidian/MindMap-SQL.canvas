@@ -1,12 +1,12 @@
 {
 	"nodes":[
-		{"id":"dcb1e6f465161f47","type":"text","text":"[[Foundations & Execution]] ","x":100,"y":-486,"width":299,"height":60},
-		{"id":"b7d88c993d76ba70","type":"text","text":"[[DQL (Querying & Shaping)]] ","x":100,"y":-416,"width":299,"height":60},
-		{"id":"5955384c30e66046","type":"text","text":"[[DDL (Schema & Constraints)]]","x":100,"y":-345,"width":299,"height":60},
-		{"id":"fb4a8601eebb4c63","type":"text","text":"[[DML (Mutations & Upserts)]] ","x":100,"y":-272,"width":299,"height":60},
-		{"id":"dfc50ff54e2993d4","type":"text","text":"[[Relational & Analytical Logic]] ","x":100,"y":-198,"width":299,"height":60},
-		{"id":"6ca38f95dc244020","type":"text","text":"[[Programmability & Views]]","x":100,"y":-118,"width":299,"height":60},
-		{"id":"cc212d2322bbdf68","x":100,"y":-38,"width":299,"height":60,"type":"text","text":"[[Transactions, Security & Tuning]]"},
+		{"id":"dcb1e6f465161f47","type":"text","text":"[[Foundations & Execution.canvas]] ","x":100,"y":-486,"width":299,"height":60},
+		{"id":"b7d88c993d76ba70","type":"text","text":"[[DQL (Querying & Shaping).canvas]] ","x":100,"y":-416,"width":299,"height":60},
+		{"id":"5955384c30e66046","type":"text","text":"[[DDL (Schema & Constraints).canvas]]","x":100,"y":-345,"width":299,"height":60},
+		{"id":"fb4a8601eebb4c63","type":"text","text":"[[DML (Mutations & Upserts).canvas]] ","x":100,"y":-272,"width":299,"height":60},
+		{"id":"dfc50ff54e2993d4","type":"text","text":"[[Relational & Analytical Logic.canvas]] ","x":100,"y":-198,"width":299,"height":60},
+		{"id":"6ca38f95dc244020","type":"text","text":"[[Programmability & Views.canvas]]","x":100,"y":-118,"width":299,"height":60},
+		{"id":"cc212d2322bbdf68","type":"text","text":"[[Transactions, Security & Tuning.canvas]]","x":100,"y":-38,"width":299,"height":60},
 		{"id":"3ba5503c2c33673c","type":"text","text":"[[SQL]] ","x":-160,"y":-267,"width":95,"height":50}
 	],
 	"edges":[
