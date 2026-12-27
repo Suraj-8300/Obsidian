@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"8133ec1d0bd3d2db","x":-172,"y":-100,"width":250,"height":60,"type":"text","text":"[[Relational Structure.canvas]]"},
+		{"id":"aeda139c6fdb0a07","type":"text","text":"","x":-125,"y":-30,"width":250,"height":60},
+		{"id":"2d7064ed3e5de966","type":"text","text":"","x":-125,"y":-30,"width":250,"height":60},
+		{"id":"e093fe09bada010f","type":"text","text":"","x":-125,"y":-30,"width":250,"height":60},
+		{"id":"dab399ce00adf53d","type":"text","text":"[[Relational vs. NoSQL Mental Model.canvas]]","x":-125,"y":-30,"width":250,"height":60},
+		{"id":"89f0d1af34f50a07","type":"text","text":"[[ERDs & Cardinality.canvas]]","x":-172,"y":80,"width":250,"height":60},
+		{"id":"3b5544a2ddcd9611","type":"text","text":"","x":-125,"y":150,"width":250,"height":60},
+		{"id":"24d99c1957bbda58","type":"text","text":"","x":-125,"y":150,"width":250,"height":60},
+		{"id":"13b300bad5812f99","type":"text","text":"","x":-125,"y":150,"width":250,"height":60},
+		{"id":"c771607062b06008","type":"text","text":"[[Normalization & Denormalization.canvas]]","x":-125,"y":150,"width":250,"height":60}
+	],
+	"edges":[]
+}
