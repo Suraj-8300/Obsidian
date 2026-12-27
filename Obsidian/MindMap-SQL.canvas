@@ -1,13 +1,21 @@
 {
 	"nodes":[
-		{"id":"3ba5503c2c33673c","type":"text","text":"[[SQL]] ","x":-58,"y":-260,"width":95,"height":50},
-		{"id":"dcb1e6f465161f47","x":145,"y":-486,"width":250,"height":60,"type":"text","text":"[[Foundations & Execution]] "},
-		{"id":"b7d88c993d76ba70","x":141,"y":-416,"width":250,"height":60,"type":"text","text":"DQL (Querying & Shaping)"},
-		{"id":"5955384c30e66046","x":145,"y":-345,"width":250,"height":60,"type":"text","text":"[[DDL (Schema & Constraints)]]"}
+		{"id":"dcb1e6f465161f47","type":"text","text":"[[Foundations & Execution]] ","x":100,"y":-486,"width":299,"height":60},
+		{"id":"b7d88c993d76ba70","type":"text","text":"[[DQL (Querying & Shaping)]] ","x":100,"y":-416,"width":299,"height":60},
+		{"id":"5955384c30e66046","type":"text","text":"[[DDL (Schema & Constraints)]]","x":100,"y":-345,"width":299,"height":60},
+		{"id":"fb4a8601eebb4c63","type":"text","text":"[[DML (Mutations & Upserts)]] ","x":100,"y":-272,"width":299,"height":60},
+		{"id":"dfc50ff54e2993d4","type":"text","text":"[[Relational & Analytical Logic]] ","x":100,"y":-198,"width":299,"height":60},
+		{"id":"6ca38f95dc244020","type":"text","text":"[[Programmability & Views]]","x":100,"y":-118,"width":299,"height":60},
+		{"id":"cc212d2322bbdf68","x":100,"y":-38,"width":299,"height":60,"type":"text","text":"[[Transactions, Security & Tuning]]"},
+		{"id":"3ba5503c2c33673c","type":"text","text":"[[SQL]] ","x":-160,"y":-267,"width":95,"height":50}
 	],
 	"edges":[
 		{"id":"8b6c86143a793d84","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"dcb1e6f465161f47","toSide":"left"},
 		{"id":"32f55a3a931c4646","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"b7d88c993d76ba70","toSide":"left"},
-		{"id":"4f420772d9259df7","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"5955384c30e66046","toSide":"left"}
+		{"id":"4f420772d9259df7","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"5955384c30e66046","toSide":"left"},
+		{"id":"5acce2be57cb036c","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"fb4a8601eebb4c63","toSide":"left"},
+		{"id":"6a6c53741cd4b3e6","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"dfc50ff54e2993d4","toSide":"left"},
+		{"id":"b874435325bce7d8","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"6ca38f95dc244020","toSide":"left"},
+		{"id":"dc7badb495e36bd4","fromNode":"3ba5503c2c33673c","fromSide":"right","toNode":"cc212d2322bbdf68","toSide":"left"}
 	]
 }
