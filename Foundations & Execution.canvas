@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"be66eb19770fa9f8","type":"text","text":"[[Relational Model & Design.canvas]] ","x":-207,"y":-306,"width":307,"height":60},
+		{"id":"ee999f2157cf7c9a","type":"text","text":"[[Type System.canvas]] ","x":-207,"y":-220,"width":307,"height":60},
+		{"id":"e3109339432ee406","x":-207,"y":-119,"width":307,"height":60,"type":"text","text":"[[Logic & NULL Semantics.canvas]] "},
+		{"id":"176ca48a64dba957","x":-207,"y":-15,"width":307,"height":60,"type":"text","text":"[[Logical Execution Order.canvas]] "}
+	],
+	"edges":[]
+}
